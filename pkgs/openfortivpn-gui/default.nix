@@ -23,13 +23,13 @@
 # Using clang here keeps the Nix build on the same compiler.
 (buildGoModule.override { stdenv = clangStdenv; }) rec {
   pname = "openfortivpn-gui";
-  version = "0.4.2";
+  version = "0.5.0";
 
   src = fetchFromGitHub {
     owner = "shini4i";
     repo = "openfortivpn-gui";
-    rev = "v0.4.2";
-    hash = "sha256-/eSytmFL4bC88ukWUmbEhFC9gXvR0aeJnThgZTtX1uI=";
+    rev = "v0.5.0";
+    hash = "sha256-jfGMJJ4RqN2J3lCYsVQ6hjDvIFqQbNblwPjhVwL+5vo=";
   };
 
   vendorHash = "sha256-MFVIe0h0fc2doBRcPtuBWgPNpLl06BwNN9wB5JQOt7k=";
