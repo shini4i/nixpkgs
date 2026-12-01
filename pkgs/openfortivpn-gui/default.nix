@@ -7,6 +7,7 @@
 {
   lib,
   buildGoModule,
+  clangStdenv,
   fetchFromGitHub,
   pkg-config,
   wrapGAppsHook4,
@@ -18,7 +19,9 @@
   openfortivpn,
 }:
 
-buildGoModule rec {
+# Upstream builds its cgo code with clang (goreleaser deb/rpm, CI, devshell).
+# Using clang here keeps the Nix build on the same compiler.
+(buildGoModule.override { stdenv = clangStdenv; }) rec {
   pname = "openfortivpn-gui";
   version = "0.4.2";
 
