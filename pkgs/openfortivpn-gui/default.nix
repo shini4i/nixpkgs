@@ -32,7 +32,7 @@
     hash = "sha256-jfGMJJ4RqN2J3lCYsVQ6hjDvIFqQbNblwPjhVwL+5vo=";
   };
 
-  vendorHash = "sha256-MFVIe0h0fc2doBRcPtuBWgPNpLl06BwNN9wB5JQOt7k=";
+  vendorHash = "sha256-Xugj8ymp3i3Mg2Sqjm/KGnL6v0dLQyF2UzeU4/csWn0=";
 
   nativeBuildInputs = [
     pkg-config
