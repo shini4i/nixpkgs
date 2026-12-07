@@ -13,13 +13,13 @@
   */
 stdenv.mkDerivation rec {
   pname = "pam-lid-block";
-  version = "0.1.0";
+  version = "0.2.0";
 
   src = fetchFromGitHub {
     owner = "shini4i";
     repo = "pam-lid-block";
-    rev = "v0.1.0";
-    hash = "sha256-Q9VeT7gKV3zB6VuQg5RKCNA8SLgJ64mcHWLHmd7Sn0k=";
+    rev = "v0.2.0";
+    hash = "sha256-b3vKbXWoGqv2KGVSoU5nBpF6nKawhlosGGgpSx9FQvA=";
   };
 
   nativeBuildInputs = [ pkg-config ];
