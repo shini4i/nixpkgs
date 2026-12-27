@@ -10,13 +10,13 @@
 
 buildGoModule rec {
   pname = "argo-compare";
-  version = "0.10.0";
+  version = "0.11.0";
 
   src = fetchFromGitHub {
     owner = "shini4i";
     repo = "argo-compare";
     rev = "v${version}";
-    hash = "sha256-VeDqbih+KXhi/9PX8kDDt2DXowbT13eEZx3zQwGWB+Q=";
+    hash = "sha256-knbQxBHZjQuqlvncD0u2NojEEAZPWUXRBMRNKmJqMQA=";
   };
 
   vendorHash = "sha256-EgdPPJW6POoeqQUfP2Pg/w8ylb32bgajhTCx9pquEcY=";
